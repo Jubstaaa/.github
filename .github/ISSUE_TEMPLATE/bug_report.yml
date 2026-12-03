@@ -1,6 +1,7 @@
 name: Bug report
 description: Something behaves differently from what it should
 labels: ["bug"]
+assignees: ["Jubstaaa"]
 body:
   - type: textarea
     id: what-happened

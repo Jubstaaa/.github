@@ -1,6 +1,7 @@
 name: Feature request
 description: Propose a change in behaviour
 labels: ["enhancement"]
+assignees: ["Jubstaaa"]
 body:
   - type: textarea
     id: problem
