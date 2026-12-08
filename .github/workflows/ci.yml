@@ -12,7 +12,7 @@ jobs:
     doctor:
         permissions:
             contents: read
-        uses: Jubstaaa/deploy-actions/.github/workflows/doctor.yml@498519e4e04b3d85ad7d5e404ba03cf7becd2a18 # v5.1.0
+        uses: Jubstaaa/deploy-actions/.github/workflows/doctor.yml@d78fde23767911d024976120dd3a8f32ef29d64a # v6.0.0
 
     gate:
         runs-on: ubuntu-latest
