@@ -8,21 +8,22 @@ repository in this account unless a repository states otherwise.
 - Open an issue first for anything beyond a small fix, so the approach can be
   agreed before you write code.
 - Check the repository's README for the toolchain. Most projects here use
-  [Bun](https://bun.com) and TypeScript.
+  [Bun](https://bun.com) and TypeScript, and run in Docker only.
 
 ## Setting up
 
+Follow the README's Getting started section. For most repositories that is:
+
 ```bash
-bun install
-bun run dev
+docker compose up --watch
 ```
 
 ## Before you open a pull request
 
-Run the project's own checks and make sure they pass:
+Run the project's full checks in the dev container and make sure they pass:
 
 ```bash
-bun run lint && bun run typecheck && bun test && bun run build
+docker compose run --rm dev bun run verify
 ```
 
 A pull request whose checks fail cannot be reviewed.

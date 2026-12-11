@@ -11,15 +11,22 @@
 
 <!-- Which checks were run, and anything tested by hand. -->
 
-- [ ] `lint` passes
-- [ ] `typecheck` passes
-- [ ] tests pass, and cover the changed behaviour
-- [ ] `build` passes
+- [ ] `bun run verify` passes in the dev container
+- [ ] tests cover the changed behaviour
+
+## Hand-written code and why
+
+<!-- Code that a dependency, framework feature or the platform could have done,
+     and why none fits. Write "none" if the change adds no such code. -->
 
 ## Risk and rollback
 
 <!-- What could break, and how to undo this. Write "none" if it is genuinely
      reversible by a revert. -->
+
+## Skills read
+
+<!-- For agent-authored pull requests: the skills the agent loaded. -->
 
 ## Notes for the reviewer
 
