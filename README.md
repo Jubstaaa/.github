@@ -23,4 +23,4 @@ The profile README shown on the account page lives in
 
 ## License
 
-MIT
+[MIT](LICENSE)
